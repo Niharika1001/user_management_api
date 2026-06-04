@@ -1,50 +1,24 @@
-const express =
-require("express");
+const express =require("express");
 
-const router =
-express.Router();
+const router =express.Router();
 
 const {
-
   getUsers,
-
   getUserById,
-
   createUser,
-
   updateUser,
-
   deleteUser
-
 } =
-require(
-  "../controllers/userController"
-);
+require("../controllers/userController");
 
-router.get(
-  "/",
-  getUsers
-);
+router.get( "/",getUsers);
 
-router.get(
-  "/:id",
-  getUserById
-);
+router.get("/:id",getUserById);
 
-router.post(
-  "/",
-  createUser
-);
+router.post("/",createUser);
 
-router.put(
-  "/:id",
-  updateUser
-);
+router.put("/:id",updateUser);
 
-router.delete(
-  "/:id",
-  deleteUser
-);
+router.delete("/:id",deleteUser);
 
-module.exports =
-router;
+module.exports =router;
