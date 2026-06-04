@@ -1,0 +1,25 @@
+Get All Users
+GET http://localhost:5000/api/users
+
+Pagination
+GET http://localhost:5000/api/users?page=2&limit=5
+
+Filter By Age
+GET http://localhost:5000/api/users?age=22
+
+Filter By City
+GET http://localhost:5000/api/users?city=hyderabad
+
+Sort
+GET http://localhost:5000/api/users?sort=age
+
+Create User
+POST http://localhost:5000/api/users
+
+{
+  "name":"Niharika",
+  "email":"niharika@gmail.com",
+  "age":22,
+  "phone":"9876543210",
+  "city":"bhimavaram"
+}
